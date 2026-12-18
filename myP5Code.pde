@@ -1,19 +1,27 @@
 //🟢Setup Procedure - Runs Once to Set The Canvas
 void setup() {
     size(400, 400); 
-    background(200,220,220);
+    background(200,220,200);
 }
 
 
 //🟢Draw Procedure - Runs on Repeat
 void draw(){
-  fill(255,255,255);
-  strokeWeight(1);
+  
 
   //💡⬇️⬇️⬇️💡 Your Code For This Project Goes Here
   
-  background(120, 230, 350,350)
+  background(120, 235, 350,450);
 
+  //tree
+  strokeWeight(3);
+  fill(0,205,113,);
+  ellipse(15,325,150,400);
+
+  //menace 
+  strokeWeight(0.0000000000001);
+  fill(255,255,255);
+  ellipse(230,370,175,170); //body
 
   
 
