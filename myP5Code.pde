@@ -12,16 +12,27 @@ void draw(){
   //💡⬇️⬇️⬇️💡 Your Code For This Project Goes Here
   
   background(120, 235, 350,450);
-
+  
   //tree
   strokeWeight(3);
   fill(0,205,113,);
   ellipse(15,325,150,400);
 
   //menace 
-  strokeWeight(0.0000000000001);
-  fill(255,255,255);
+  strokeWeight(0.00000000000000001);
+  fill(140,240,370);
+   rotate(0.3);
+   ellipse (360,200,120,400); //tail
+   rotate(-0.3);
+   fill(255,255,255);
+   strokeWeight(1);
+   ellipse (230,250,175,170);//head
   ellipse(230,370,175,170); //body
+  
+  
+ 
+
+  
 
   
 
