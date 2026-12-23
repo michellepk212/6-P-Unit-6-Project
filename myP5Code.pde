@@ -19,16 +19,16 @@ void draw(){
   ellipse(15,325,150,400);
 
   //menace 
-  strokeWeight(0.00000000000000001);
+  strokeWeight(1);
   fill(160,240,370);
    rotate(0.3);
    ellipse (360,200,120,400); //tail
    rotate(-0.3);
    fill(255,255,255);
    
-   
+   ellipse(230,370,175,170); //body
    ellipse (230,250,175,170);//head
-  ellipse(230,370,175,170); //body
+  
   
   fill(0,0,0,)
   ellipse (180,240,40,40); //eye1
@@ -43,18 +43,35 @@ void draw(){
    arc(260,245,30,25,radians(-20),radians(190));
 
   strokeWeight(0.00000000000000000000000001);
-  fill(160,240,370);//nose
+  fill(160,240,370);//bluenose
   ellipse(220,240,25,25);
 
   fill(255,182,193);//blush1/2
   ellipse(160,270,20,15);
   ellipse(290,270,20,15);
 
+
 fill(255,255,255);//ear1
 rotate(0.9);
   rect(215,-50,45,32);
   rotate(-0.9);
 
+rotate(-0.9)
+  rect(20,300,45,32);//ear2
+  rotate(0.9)
+
+ 
+
+fill(0,0,0);//mouth
+ellipse(220,267,6,6);
+arc(213,268,10,10,radians(-20),radians(240));
+arc(225,268,10,10,radians(-60),radians(200));
+
+fill(255,255,255);//arm
+strokeWeight(2);
+rotate(0.5)
+ellipse(290,200,20,40);
+rotate(-0.5)
   
  
 
